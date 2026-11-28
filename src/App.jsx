@@ -2,6 +2,8 @@ import Header from './NewHeader.jsx'
 import ChartWindow from './ChartWindow.jsx'
 import Log from './Log.jsx'
 import PlannedMeals from './PlannedMeals.jsx'
+import ShoppingList from './ShoppingList.jsx'
+import MissingInfo from './MissingInfo.jsx'
 import './App.css'
 
 
@@ -13,7 +15,11 @@ function App() {
       <ChartWindow/>
       <div>
         <Log/>
-        <PlannedMeals/>
+        <div id="sideBySide">
+          <PlannedMeals/>
+          <ShoppingList/>
+        </div>
+        <MissingInfo/>
       </div>
     </div>
   </>

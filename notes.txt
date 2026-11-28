@@ -6,4 +6,5 @@ kill sounds!
     Help: List Signal Sounds
 
 
+every button creates a pop-up, learn how to do that
 

@@ -1,4 +1,4 @@
-
+import './PlannedMeals.css'
 
 
 function PlannedMeals(){
